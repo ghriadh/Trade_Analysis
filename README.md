@@ -33,12 +33,39 @@ A few problems this project had to solve beyond "load CSV into a dashboard":
 
 ---
 
+## SQL
+
+SQL covers the whole project, from raw files to business answers:
+
+| Part | Where | What it contains |
+|---|---|---|
+| **1. ETL** | [`src/sql/`](src/sql/) | Bronze, silver and gold layers in pure SQL, with quality gates that stop the run on a broken reference |
+| **2. Full analysis** | [`trade_analysis.ipynb`](src/sql/analysis/trade_analysis.ipynb) | The trade analysis rebuilt in SQL: concentration, dependency, scoring, stress tests |
+| **3. Business questions** | [`sql/business_questions/`](sql/business_questions/) | 12 short questions, each with its query, result and conclusion |
+
+**In a hurry? Start with part 3.** Three examples:
+
+- **[Did world exports really stall in 2024?](sql/business_questions/03_world_growth_constant_panel.sql)** No: the 3.2% fall comes from missing reporters. On a constant panel of 129 countries, exports grew by 1.4%.
+- **[Which large exporters rely on the fewest customers?](sql/business_questions/04_export_concentration_hhi.sql)** Mexico and Canada, with nearly 80% of exports going to the USA.
+- **[Do partners report the same trade as France?](sql/business_questions/12_mirror_data_gap.sql)** Only 2 of its 10 largest customers match within 10%.
+
+Techniques: CTEs, window functions (`RANK`, `LAG`, `NTILE`, running totals), self-joins, `HAVING`, `PERCENTILE_CONT`, gaps and islands.
+
+The same questions run live, with charts, on the **SQL Showcase** page of the app. To run them locally:
+
+```bash
+python sql/business_questions/run.py
+```
+
+---
+
 ## App pages
 
 | Page | Description |
 |---|---|
 | Pipeline | Run bronze / silver / gold pipelines from the UI |
 | Architecture | ETL architecture overview + live cross-backend demo |
+| SQL Showcase | 12 business questions run live in SQL, and the pure-SQL ETL code |
 | Trade Overview | Global trade summary and trends |
 | Global Trade Dynamic | Trade flow evolution over time |
 | Country Trade Profile | Exports, imports and trade balance by country |
@@ -80,6 +107,7 @@ Trade_Analysis/
 │   ├── db/                     # connector factory + multi-backend loader
 │   ├── bootstrap/              # Schema creation
 │   └── config/                 # Settings, DB config, logging
+├── sql/business_questions/    # 12 business questions in SQL (query, result, conclusion)
 ├── Analysis/
 │   ├── notebooks/              # pandas analysis (Trade, Indicators, Link)
 │   └── notebooks_sql/          # pure-SQL analysis (jupysql)

@@ -1,0 +1,50 @@
+{
+  "01": {
+    "question": "Quels sont les 10 premiers clients de la France en 2024, et quelle part de ses exportations représentent-ils ?",
+    "conclusion": "Six clients absorbent un peu plus de la moitié des exportations françaises (51 %), et cinq d'entre eux sont européens. L'Allemagne en prend 13 % à elle seule."
+  },
+  "02": {
+    "question": "Comment les exportations, les importations et le solde commercial de la France ont-ils évolué chaque année ?",
+    "conclusion": "La France est en déficit de biens chaque année. Le déficit a culminé à 207 Md$ en 2022, quand les importations ont augmenté de 21 % contre 13 % pour les exportations. Il est revenu à 116 Md$ en 2024."
+  },
+  "03": {
+    "question": "Les exportations mondiales ont-elles vraiment reculé en 2024, ou manque-t-il des pays dans les données ?",
+    "conclusion": "La baisse de 3,2 % en 2024 est un trou de données : 136 pays seulement avaient déclaré, contre 163 en 2023. Sur les 129 pays présents chaque année, les exportations augmentent de 1,4 %."
+  },
+  "04": {
+    "question": "Quels grands exportateurs dépendent du plus petit nombre de clients ? (2023, plus de 20 Md$ d'exportations)",
+    "conclusion": "Le Mexique et le Canada sont les plus exposés : chacun vend près de 80 % de ses biens aux États-Unis. Une seule décision commerciale américaine touche donc l'essentiel de leurs exportations."
+  },
+  "05": {
+    "question": "Quels pays ont été en déficit de biens chaque année, et lequel a le plus grand déficit ?",
+    "conclusion": "Les États-Unis ont le plus grand déficit, environ 1 000 Md$ par an en moyenne. La France est 4e : ses exportations couvrent 84 % de ses importations, mieux que le Royaume-Uni (67 %) ou l'Inde (66 %)."
+  },
+  "06": {
+    "question": "Quelles relations commerciales sont les plus déséquilibrées ? (2023, pays échangeant plus de 50 Md$)",
+    "conclusion": "Les États-Unis pèsent 64 % du commerce du Canada, mais le Canada ne pèse que 15 % du commerce américain. La Chine occupe la même position face à des exportateurs de matières premières comme la RD Congo, l'Angola, le Pérou et le Chili."
+  },
+  "07": {
+    "question": "Quels sont les 3 premiers exportateurs de chaque région, et quelle part de la région représentent-ils ? (2023)",
+    "conclusion": "Un pays domine nettement les Amériques (États-Unis, 51 %) et l'Océanie (Australie, 87 %). L'Europe est plus partagée : l'Allemagne est première avec 21 %. La Russie est absente, faute de données pour 2023."
+  },
+  "08": {
+    "question": "Comment l'inflation du pays « typique » a-t-elle évolué, et les écarts entre pays se sont-ils creusés ?",
+    "conclusion": "L'inflation médiane est passée de 1,9 % en 2020 à 8,0 % en 2022, puis à 3,0 % en 2024. La moyenne est toujours plus élevée, car quelques cas d'hyperinflation la tirent vers le haut : c'est donc la médiane qu'il faut citer."
+  },
+  "09": {
+    "question": "Quels exportateurs ont progressé le plus vite entre 2015 et 2023, et combien de places ont-ils gagnées ?",
+    "conclusion": "La Slovénie et le Viet Nam progressent de plus de 10 % par an. Le Viet Nam partait d'un niveau six fois plus élevé et passe de la 25e à la 21e place. Une grande partie du gain slovène vient du commerce avec la Suisse (0,5 Md$ en 2015, 16,2 Md$ en 2023)."
+  },
+  "10": {
+    "question": "Quels pays ont augmenté leurs exportations pendant au moins 5 années de suite ? (2015-2024, plus de 20 Md$)",
+    "conclusion": "Seuls quatre grands exportateurs y parviennent. Le Viet Nam, l'Irlande et la Chine ont continué à progresser malgré le choc de 2020, et la série de la Suisse se poursuivait encore en 2024."
+  },
+  "11": {
+    "question": "Les pays riches ont-ils des clients plus diversifiés ? (2023)",
+    "conclusion": "Oui. L'indice de concentration médian (HHI) baisse à chaque niveau de revenu, de 0,146 à 0,092, et le quart le plus riche vend à deux fois plus de partenaires que le plus pauvre (212 contre 107). C'est une corrélation, pas une preuve de cause."
+  },
+  "12": {
+    "question": "Les partenaires de la France déclarent-ils les mêmes échanges qu'elle ? (2023, 10 premiers clients)",
+    "conclusion": "Seuls 2 des 10 premiers clients concordent avec les chiffres français à 10 % près. La plupart des partenaires de l'UE déclarent moins, et la Chine déclare 34 % de plus. Causes probables : règles d'origine, transit par des pays tiers et coûts de transport. Il faut donc citer un solde bilatéral avec sa source."
+  }
+}

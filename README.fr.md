@@ -33,12 +33,39 @@ Quelques problèmes que ce projet a dû résoudre, au-delà de « charger un CSV
 
 ---
 
+## SQL
+
+Le SQL couvre tout le projet, des fichiers bruts aux réponses métier :
+
+| Partie | Où | Contenu |
+|---|---|---|
+| **1. ETL** | [`src/sql/`](src/sql/) | Couches bronze, silver et gold en SQL pur, avec des contrôles qualité qui arrêtent l'exécution si une référence est cassée |
+| **2. Analyse complète** | [`trade_analysis.ipynb`](src/sql/analysis/trade_analysis.ipynb) | L'analyse du commerce refaite en SQL : concentration, dépendance, scores, tests de sensibilité |
+| **3. Questions métier** | [`sql/business_questions/`](sql/business_questions/) | 12 questions courtes, chacune avec sa requête, son résultat et sa conclusion (en anglais) |
+
+**Peu de temps ? Commencez par la partie 3.** Trois exemples :
+
+- **[Les exportations mondiales ont-elles vraiment reculé en 2024 ?](sql/business_questions/03_world_growth_constant_panel.sql)** Non : la baisse de 3,2 % vient de pays qui n'ont pas encore déclaré. À panel constant (129 pays), elles augmentent de 1,4 %.
+- **[Quels grands exportateurs dépendent du plus petit nombre de clients ?](sql/business_questions/04_export_concentration_hhi.sql)** Le Mexique et le Canada, avec près de 80 % de leurs exportations vers les États-Unis.
+- **[Les partenaires de la France déclarent-ils les mêmes échanges qu'elle ?](sql/business_questions/12_mirror_data_gap.sql)** Seuls 2 de ses 10 premiers clients concordent à 10 % près.
+
+Techniques : CTE, fonctions de fenêtre (`RANK`, `LAG`, `NTILE`, cumuls), auto-jointures, `HAVING`, `PERCENTILE_CONT`, « gaps and islands ».
+
+Les mêmes questions s'exécutent en direct, avec des graphiques, dans la page **Vitrine SQL** de l'application. Pour les lancer en local :
+
+```bash
+python sql/business_questions/run.py
+```
+
+---
+
 ## Pages de l'application
 
 | Page | Description |
 |---|---|
 | Pipeline | Lancer les pipelines bronze / silver / gold depuis l'interface |
 | Architecture | Vue d'ensemble de l'architecture ETL + démo en direct multi-backend |
+| Vitrine SQL | 12 questions métier exécutées en direct en SQL, et le code de l'ETL en SQL pur |
 | Trade Overview | Résumé et tendances du commerce mondial |
 | Global Trade Dynamic | Évolution des flux commerciaux dans le temps |
 | Country Trade Profile | Exports, imports et balance commerciale par pays |
@@ -80,6 +107,7 @@ Trade_Analysis/
 │   ├── db/                     # fabrique de connecteurs + loader multi-backend
 │   ├── bootstrap/              # Création des schémas
 │   └── config/                 # Paramètres, config DB, logging
+├── sql/business_questions/    # 12 questions métier en SQL (requête, résultat, conclusion)
 ├── Analysis/
 │   ├── notebooks/              # Analyse pandas (Trade, Indicators, Link)
 │   └── notebooks_sql/          # Analyse SQL pur (jupysql)

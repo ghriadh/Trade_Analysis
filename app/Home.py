@@ -150,6 +150,7 @@ STRINGS = {
         "nav_home": "Home",
         "nav_pipeline": "Pipeline",
         "nav_architecture": "Architecture",
+        "nav_sql": "SQL Showcase",
         "nav_overview_scope": "Overview & Scope",
         "nav_global_dynamics": "Global Dynamics",
         "nav_country_profile": "Country Profile",
@@ -279,6 +280,7 @@ STRINGS = {
         "nav_home": "Accueil",
         "nav_pipeline": "Pipeline",
         "nav_architecture": "Architecture",
+        "nav_sql": "Vitrine SQL",
         "nav_overview_scope": "Aperçu & périmètre",
         "nav_global_dynamics": "Dynamique mondiale",
         "nav_country_profile": "Profil pays",
@@ -516,6 +518,9 @@ pg = st.navigation({
     _s("section_etl"): [
         st.Page(str(_P / "_01_Pipeline.py"),      title=_s("nav_pipeline"),      icon="🔩"),
         st.Page(str(_P / "_02_Architecture.py"),  title=_s("nav_architecture"),  icon="🏗️"),
+    ],
+    "SQL": [
+        st.Page(str(_P / "_15_SQL.py"),           title=_s("nav_sql"),           icon="🧮"),
     ],
     _s("section_trade"): [
         st.Page(str(_P / "_03_Trade_Overview.py"),          title=_s("nav_overview_scope"),     icon="📋"),
