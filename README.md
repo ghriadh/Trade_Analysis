@@ -12,7 +12,7 @@ Data sources: **UN Comtrade** (bilateral trade flows) · **World Bank API** (mac
 
 ## Live app
 
-🔗 _Deployed app link — add once live on Streamlit Community Cloud._
+🔗 **[tradeanalysis-ghriadh.streamlit.app](https://tradeanalysis-ghriadh.streamlit.app/)**
 
 The **Architecture** page includes a live demo that runs the exact same SQL query against DuckDB, Databricks and SQL Server simultaneously and shows the results side by side, to prove the pipeline produces identical data regardless of backend.
 

@@ -12,7 +12,7 @@ Sources de données : **UN Comtrade** (flux commerciaux bilatéraux) · **API Wo
 
 ## Application en ligne
 
-🔗 _Lien de l'app déployée — à ajouter une fois en ligne sur Streamlit Community Cloud._
+🔗 **[tradeanalysis-ghriadh.streamlit.app](https://tradeanalysis-ghriadh.streamlit.app/)**
 
 La page **Architecture** inclut une démo en direct qui exécute exactement la même requête SQL simultanément sur DuckDB, Databricks et SQL Server, et affiche les résultats côte à côte pour prouver que le pipeline produit des données identiques quel que soit le backend.
 
